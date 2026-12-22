@@ -44,7 +44,6 @@ FROM jan_2025
 ORDER BY Monthly_Increase DESC
 LIMIT 5;
 
-
 --RESULT:
 --Cray fish small white	6227.04
 --Goat Meat Bone in	6202.36
